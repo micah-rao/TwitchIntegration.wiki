@@ -1,4 +1,4 @@
 Welcome to the TwitchIntegration wiki!
 
-1. [basic plugin installation]
-2. [plugin configuration]
+*  [basic plugin installation](https://github.com/jstN0body/TwitchIntegration/wiki/Basic-Plugin-Installation)
+*  [plugin configuration]
