@@ -11,3 +11,5 @@ Open the `config.yml` file in the TwitchIntegration folder within your server's 
 *  `bitsfor*:` These are just the amounts of bits for the different actions.
 
 *  `channelpoints:` These are the titles of the channel point rewards that correspond to the actions, you can change them to what you want and they will work as long as you have a channel point reward with the name on your Twitch channel.
+
+*  `followerlist:` This is a path to the `TwitchIntegration` folder in your plugins folder just go to the folder, copy the path and paste it here.
