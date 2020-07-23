@@ -4,4 +4,6 @@
 
 3. Stop the server.
 
+4. Download the `cavespread.zip` file from the link in the readme, and put in the datapacks folder within your server's world folder.
+
 Next -> [plugin configuration]
