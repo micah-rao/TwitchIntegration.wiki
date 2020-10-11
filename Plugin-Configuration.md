@@ -10,6 +10,6 @@ Open the `config.yml` file in the TwitchIntegration folder within your server's 
 
 *  `bitsfor*:` These are just the amounts of bits for the different actions.
 
-* `world and netherworld:` These are the folders for your world and your nether world. To get yours, check your `server.properties` for a value with the name `level-name` that is your world name, in the plugin config set the value of `world` equal to that of `level-name`. `nether-world` is the name of you world's nether it's the same as `world` but followed by `_nether` e.g. `world -> world_nether`.
+* `world and netherworld:` These are the folders for your world and your nether world. To get yours, check your `server.properties` for a value with the name `level-name` that is your world name, in the plugin config set the value of `world` equal to that of `level-name`.   `nether-world` is the name of you world's nether it's the same as `world` but followed by `_nether` e.g. `world -> world_nether`.
 
 *  `channelpoints:` These are the titles of the channel point rewards that correspond to the actions, you can change them to what you want and they will work as long as you have a channel point reward with the name on your Twitch channel.
